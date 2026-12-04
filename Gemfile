@@ -1,10 +1,3 @@
 source "https://rubygems.org"
 
 gem "metanorma-cli"
-gem "metanorma-standoc", github: "metanorma/metanorma-standoc", branch: "main"
-gem "isodoc", github: "metanorma/isodoc", branch: "main"
-gem "isodoc-i18n", github: "metanorma/isodoc-i18n", branch: "main"
-gem "pubid", github: "pubid/pubid", branch: "main"
-gem "moxml", github: "lutaml/moxml", branch: "main"
-gem "leptris"
-gem "lutaml-model"
